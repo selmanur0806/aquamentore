@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#f5f5f5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="25dp">
+
+        <TextView
+            android:id="@+id/textViewGuncelleBaslik"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profilini Tamamla"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:layout_marginBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/editTextYeniBoy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Boyunuz (cm)"
+            android:inputType="number"
+            android:padding="15dp"
+            android:layout_marginBottom="10dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"/>
+
+        <EditText
+            android:id="@+id/editTextYeniYas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Yaşınız"
+            android:inputType="number"
+            android:padding="15dp"
+            android:layout_marginBottom="10dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"/>
+
+        <EditText
+            android:id="@+id/editTextYeniKilo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kilonuz (kg)"
+            android:inputType="numberDecimal"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aktivite Seviyeniz:"
+            android:textStyle="bold"
+            android:textColor="#555555"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupAktiviteGuncelle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/radioAzGuncelle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Az (Hareketsiz)"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/radioOrtaGuncelle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Orta (Aktif)"/>
+
+            <RadioButton
+                android:id="@+id/radioCokGuncelle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Çok (Sporcu)"/>
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="120dp"
+            android:orientation="horizontal"
+            android:background="@drawable/info_box_bg"
+            android:padding="18dp"
+            android:layout_marginBottom="25dp"
+            android:backgroundTint="#E3F2FD"
+            android:elevation="3dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💡"
+                android:textSize="22sp"
+                android:layout_marginEnd="15dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Boy, yaş, kilo ve aktivite verileriniz; vücut kitle indeksiniz ile biyometrik veri entegrasyonunuzu hesaplayarak size en doğru hidrasyon oranını sunmak için kullanılacaktır."
+                android:textSize="13sp"
+                android:textColor="#1565C0"
+                android:lineSpacingExtra="5dp"
+                android:textStyle="italic|bold"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnProfilGuncelle"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Kaydet ve Başla"
+            android:textSize="18sp"
+            android:backgroundTint="#00796B"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:onClick="profilGuncelleAction" />
+
+    </LinearLayout>
+</ScrollView>

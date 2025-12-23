@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_today"
+            android:title="Su Takibi" />
+
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Ayarlar ve Profil" />
+
+        <item
+            android:id="@+id/nav_guncelle"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Kilo/Ağırlık Güncelle" />
+
+        <item
+            android:id="@+id/nav_slideshow"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="İstatistikler" />
+    </group>
+
+    <item android:title="Oturum">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_menu_close_clear_cancel"
+                android:title="Oturumu Kapat / Çıkış Yap" />
+        </menu>
+    </item>
+
+</menu>

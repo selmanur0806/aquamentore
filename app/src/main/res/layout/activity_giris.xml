@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#f5f5f5"
+    tools:context=".GirisActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hesabınıza Giriş Yapın"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/editTextGirisKullaniciAdi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kullanıcı Adı"
+        android:inputType="textPersonName"
+        android:padding="15dp"
+        android:layout_marginBottom="10dp"
+        android:background="#FFFFFF"/>
+
+    <EditText
+        android:id="@+id/editTextGirisSifre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Şifre"
+        android:inputType="textPassword"
+        android:padding="15dp"
+        android:layout_marginBottom="20dp"
+        android:background="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnGirisYap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Giriş Yap"
+        android:textSize="18sp"
+        android:padding="15dp"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="10dp"
+        android:onClick="girisYap" />
+
+    <TextView
+        android:id="@+id/textViewSifremiUnuttum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Şifremi Unuttum"
+        android:textColor="#2196F3"
+        android:textSize="14sp"
+        android:padding="5dp"
+        android:layout_marginBottom="20dp"
+        android:onClick="sifremiUnuttumSayfasinaGit"/>
+
+    <Button
+        android:id="@+id/btnKayitOlGecis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hesabın Yok Mu? Üye Ol"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:backgroundTint="#FF9800"
+        android:onClick="kayitSayfasinaGit" />
+
+</LinearLayout>
